@@ -1,8 +1,8 @@
-# Financial Inclusion Analytics – Financial Data Warehouse
+# Financial Inclusion Warehouse Analytics
 
 ## Project Overview
 
-An end-to-end Financial Inclusion Analytics project designed to analyze loan portfolio performance, repayment behavior, collection efficiency, and financial inclusion using Python, MySQL, SQL, and Power BI.
+An end-to-end Financial Inclusion Analytics project designed to analyze loan portfolio performance, repayment behavior, collection efficiency, and financial inclusion using Python,  My SQL, and Power BI.
 
 The project demonstrates how raw financial data can be transformed into a structured data warehouse and converted into actionable business insights through SQL analytics and interactive dashboards.
 
@@ -21,7 +21,6 @@ The project demonstrates how raw financial data can be transformed into a struct
 |---|---|
 | Python | Data generation, cleaning, loading, and validation |
 | MySQL | Data storage and warehouse management |
-| SQL | Data transformation and KPI calculations |
 | Power BI | Interactive dashboards and visualization |
 | Git & GitHub | Version control and project management |
 
@@ -131,56 +130,3 @@ It focuses on:
 - PAR30 and PAR90 monitoring
 - Collection efficiency
 - Digital collections
-- Portfolio segmentation and trends
-
-The Power BI file is available under `data/powerbi/`.
-
-## Getting Started
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/AmulyaChougale/Financial-Inclusion-Analytics.git
-cd Financial-Inclusion-Analytics
-```
-
-### 2. Create a Python virtual environment
-
-```bash
-python -m venv venv
-```
-
-Activate it on Windows:
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-### 3. Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 4. Configure MySQL
-
-Install and start MySQL, create the required database, and configure your database connection settings locally.
-
-Do not commit database passwords or credentials.
-
-### 5. Run the project
-
-Use the Python scripts in the `scripts/` directory and SQL scripts in the `sql/` directory according to the documented data pipeline.
-
-### 6. Open the dashboard
-
-Open `data/powerbi/Dashboard.pbix` using Microsoft Power BI Desktop.
-
-## Future Enhancements
-
-- Automate the data pipeline.
-- Introduce scheduled warehouse refreshes.
-- Add advanced portfolio risk segmentation.
-- Develop predictive loan default models.
-- Implement automated data-quality monitoring.
-
