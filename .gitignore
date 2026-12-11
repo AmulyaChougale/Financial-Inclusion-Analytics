@@ -1,0 +1,25 @@
+# Python environment and cache
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Raw datasets
+data/raw/
+
+# Power BI exported datasets
+data/powerbi/*.csv
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Local notes and statements
+stmt.txt
